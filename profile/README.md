@@ -6,6 +6,7 @@ Welcome to the official GitHub organization of **Catnip Studios**! We are an ind
 
 ### Our Featured Projects
 
+* **🧸 Shh... Something can Hear Him:** An experimental horror experience controlled via a custom physical plush bear controller powered by Arduino sensors, blending tactile hardware interactions with tense stealth and audio-reactive gameplay. Winner of *Best Marketing* and *Best Technology* at the PUCPR Game Show.
 * **🐸 Broggers:** An award-winning academic project! A game where you must protect a banjo-playing old lady frog from incoming swamp waves. Winner of *Best Art* and *1st Place (General Vote)* at the PUCPR Game Show.
 * **🐱 C de Gato: Projeto Hell:** A stylized, action-packed indie game concept filled with personality, chaos, and creative mechanics.
 
